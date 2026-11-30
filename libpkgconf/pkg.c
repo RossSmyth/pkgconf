@@ -1156,6 +1156,7 @@ pkg_find(pkgconf_client_t *client, const char *name, bool allow_path)
 {
 	pkgconf_pkg_t *pkg = NULL;
 	pkgconf_node_t *n;
+	allow_path = true;
 
 	PKGCONF_TRACE(client, "looking for: %s", name);
 
